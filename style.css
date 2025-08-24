@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  transition: background-color 0.5s ease;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+.tagline {
+  font-style: italic;
+  color: #ccc;
+}
+
+nav {
+  background: #444;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+main {
+  padding: 20px;
+}
+
+.mood-buttons button {
+  margin: 10px;
+  padding: 15px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#playlist-display {
+  margin-top: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+footer .socials a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Responsive Menu */
+@media (max-width: 600px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+
+  .hamburger {
+    display: block;
+    position: absolute;
+    right: 20px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}

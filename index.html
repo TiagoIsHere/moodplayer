@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoodTunes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>MoodTunes</h1>
+    <p class="tagline">The UAT student's dream player</p>
+  </header>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="hamburger">&#9776;</div>
+  </nav>
+
+  <main>
+    <section class="mood-selector">
+      <h2>How are you feeling today?</h2>
+      <div class="mood-buttons">
+        <button onclick="selectMood('happy')">😊 Happy</button>
+        <button onclick="selectMood('sad')">😢 Sad</button>
+        <button onclick="selectMood('chill')">😌 Chill</button>
+        <button onclick="selectMood('energetic')">⚡ Energetic</button>
+      </div>
+    </section>
+
+    <section id="playlist-display" class="hidden">
+      <p id="mood-description"></p>
+      <iframe id="playlist-frame" width="300" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact: asm.gua.alk@gmail.com</p>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">Spotify</a>
+    </div>
+    <p>&copy; 2025 MoodTunes</p>
+  </footer>
+
+  <script src="js/moodData.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
